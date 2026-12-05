@@ -37,4 +37,4 @@ if shared.Kovak then
     if shared.Kovak.init then shared.Kovak.init() end
 end
 
-print("[Kovak HUB] v17 carregado | cidkagenoushadow705/kovak-hub")
+print("[Kovak HUB] v17 carregado | ShadowTheTrueAura/kovak-hub")
